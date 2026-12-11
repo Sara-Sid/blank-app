@@ -1,5 +1,4 @@
-
-   # F1 Data Lab
+ # F1 Data Lab
 
 **Live app:** [http://localhost:8501]
 **Repository:** [ADD YOUR GITHUB URL]
