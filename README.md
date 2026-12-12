@@ -2,7 +2,7 @@
 
 **Live app:** [http://localhost:8501]
 **Repository:** [ADD YOUR GITHUB URL]
-**Course:** Bring Your Own Data, final project
+
 
 
 An interactive Formula 1 analytics app that combines historical race results with modern tyre and lap-timing data to show how tyre choice, stint length and pit timing decide a race.
