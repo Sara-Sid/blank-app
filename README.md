@@ -1,6 +1,7 @@
  # F1 Data Lab
 
-**Live app:** [http://localhost:8501 ]
+**Live app:** [https://f1appy.streamlit.app/]
+----
 **Repository:** [origin  https://github.com/Sara-Sid/blank-app]
 
 
